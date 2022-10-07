@@ -6,3 +6,12 @@ Welcome to the Git wiki!
   * 用語確認: 真正性
   * 場面: git push時など。
 * 2021.8頃に、パスワードが廃止され、個人アクセストークンになってからは?
+
+## GitHub Actions
+* 仮想環境の構築
+  * pyenv, venv, pipenv, poetry
+* yamlの書き方, スクリプトの文法
+* GitHub Actionsサーバの方で、pytestコマンドはどこから参照されたのか?
+---
+* プロジェクトmaster-research-densoについて、モジュールの相対パスを更新する。
+  * Github Actionsの仕様に沿うように。
