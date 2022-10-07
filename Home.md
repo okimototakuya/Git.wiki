@@ -13,6 +13,5 @@ Welcome to the Git wiki!
   * pyenv, venv, pipenv, poetry
 * yamlの書き方, スクリプトの文法
 * GitHub Actionsサーバの方で、pytestコマンドはどこから参照されたのか?
-***
 * プロジェクトmaster-research-densoについて、モジュールの相対パスを更新する。
   * Github Actionsの仕様に沿うように。
